@@ -29,7 +29,7 @@ data class BatteryState(val level: Int, val isCharging: Boolean)
 
 /**
  * Battery sync: publishes this device's battery level + charging state as the `battery.state` state slot (see
- * `docs/plans/state-sync.md`), tracks every other device's last report for the paired-devices UI, and raises a low-battery
+ * `wiki:docs/plans/state-sync.md`), tracks every other device's last report for the paired-devices UI, and raises a low-battery
  * alert (via [onLowBattery]) when a peer drops to [LOW_THRESHOLD] or below while not charging.
  *
  * The decisions (change detection, last-write-wins per sender, the once-per-episode alert) are the core's `Battery`

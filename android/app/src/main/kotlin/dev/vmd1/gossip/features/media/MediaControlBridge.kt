@@ -195,7 +195,7 @@ class MediaControlBridge(
     }
 
     /** Reports the current now-playing state as the `media.nowplaying` state slot. The core sends it to every device that
-     *  connects later and repairs it periodically (see `docs/plans/state-sync.md`), so nothing here resends it. No session
+     *  connects later and repairs it periodically (see `wiki:docs/plans/state-sync.md`), so nothing here resends it. No session
      *  (it ended, or never existed) clears the slot, so the Macs stop showing the last track. Setting what the slot
      *  already holds does nothing, so this is safe to call on any event. */
     private fun publishNowPlaying() {

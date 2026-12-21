@@ -85,7 +85,7 @@ data class NotificationRemovedPayload(val id: String) {
     )
 }
 
-/** The value of the `notification.active` state slot (android -> mesh, see `docs/plans/state-sync.md`): the ids of every
+/** The value of the `notification.active` state slot (android -> mesh, see `wiki:docs/plans/state-sync.md`): the ids of every
  *  notification the phone is currently mirroring, so a receiver can drop any mirrored copy that is no longer in the list
  *  (a `notification.removed` that was lost to a disconnect or race). Receivers only act on notifications they have held
  *  for a few seconds, so a snapshot that raced a newer `notification.posted` never removes it. */

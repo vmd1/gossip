@@ -1,6 +1,6 @@
 namespace Gossip.Shell;
 
-/// <summary>The pure rules of file transfer (docs/plans/file-transfer.md), pinned by schema/file-transfer-cases.json and
+/// <summary>The pure rules of file transfer (wiki:docs/plans/file-transfer.md), pinned by schema/file-transfer-cases.json and
 /// mirrored by the Mac and Android apps.</summary>
 public static class FileTransferRules
 {

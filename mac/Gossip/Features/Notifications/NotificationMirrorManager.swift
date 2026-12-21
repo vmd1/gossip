@@ -103,7 +103,7 @@ final class NotificationMirrorManager: NSObject, ObservableObject {
         transportManager?.router.register(prefix: "notification.removed") { [weak self] envelope in
             self?.handleRemoved(envelope)
         }
-        // Which notifications each phone is still mirroring is a synchronised state slot (see `docs/plans/state-sync.md`):
+        // Which notifications each phone is still mirroring is a synchronised state slot (see `wiki:docs/plans/state-sync.md`):
         // the core keeps it correct across disconnects, so a removal that was lost is repaired here.
         transportManager?.addOnStateChanged { [weak self] change in
             guard change.slot == "notification.active" else { return }

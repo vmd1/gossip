@@ -15,7 +15,7 @@ struct BatteryState: Equatable {
 /// low-battery notification when a peer drops to `lowThreshold` or below while not charging.
 ///
 /// The decisions (change detection, last-write-wins per sender, the once-per-episode alert) are the core's `Battery`
-/// (`desktop/core/src/features/battery.rs`); reconciliation is the core's state sync (`docs/plans/state-sync.md`), so
+/// (`desktop/core/src/features/battery.rs`); reconciliation is the core's state sync (`wiki:docs/plans/state-sync.md`), so
 /// nothing here resends on connect or on a timer. This class only reads the power source and shows the result.
 final class BatterySyncManager: ObservableObject {
     static let lowThreshold = Int(GossipCoreKit.batteryLowThreshold())

@@ -1,6 +1,6 @@
 package dev.vmd1.gossip.features.filetransfer
 
-/** The pure rules of file transfer (`docs/plans/file-transfer.md`), pinned by `schema/file-transfer-cases.json` and
+/** The pure rules of file transfer (`wiki:docs/plans/file-transfer.md`), pinned by `schema/file-transfer-cases.json` and
  *  mirrored by the Mac app. */
 object FileTransferRules {
     const val CHUNK_SIZE = 1_048_576

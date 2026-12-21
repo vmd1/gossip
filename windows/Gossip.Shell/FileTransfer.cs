@@ -10,7 +10,7 @@ public sealed record IncomingOffer(string TransferId, string PeerId, string Peer
 public sealed record TransferInfo(string TransferId, string PeerId, string Name, long Size, bool Outgoing, string State, long Bytes);
 
 /// <summary>
-/// File transfer (docs/plans/file-transfer.md). The receiver must accept every offer; chunks are 1 MiB raw frames written
+/// File transfer (wiki:docs/plans/file-transfer.md). The receiver must accept every offer; chunks are 1 MiB raw frames written
 /// at offset index*chunkSize (so a repeat is harmless); <c>file.accept(next)</c> is both the answer and the resume request,
 /// and the sender re-offers on every fresh connection and every 30 s while unanswered. All handlers are idempotent.
 /// </summary>

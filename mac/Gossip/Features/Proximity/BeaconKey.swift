@@ -32,7 +32,7 @@ enum BeaconTag {
 
 /// Shares this device's BLE beacon key with its directly connected trusted peers (so they can recognise its advertisements)
 /// and stores the keys peers share. The key is the **direct-only** `direct.ble.beacon_key` state slot (see
-/// `docs/plans/state-sync.md`): the core sends it only to devices connected straight to this one, never through the mesh,
+/// `wiki:docs/plans/state-sync.md`): the core sends it only to devices connected straight to this one, never through the mesh,
 /// and keeps it correct across reconnects, so nothing here resends it.
 final class BeaconKeyManager {
     private let transportManager: TransportManager

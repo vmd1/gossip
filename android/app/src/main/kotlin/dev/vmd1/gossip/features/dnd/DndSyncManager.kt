@@ -24,7 +24,7 @@ private const val TAG = "DndSyncManager"
  * Bridges Android's Do Not Disturb (Focus) state with the other devices in the mesh.
  *
  * Reporting: observes `NotificationManager`'s interruption filter via a `BroadcastReceiver` for
- * `ACTION_INTERRUPTION_FILTER_CHANGED` and publishes it as the `dnd.state` state slot (see `docs/plans/state-sync.md`), so
+ * `ACTION_INTERRUPTION_FILTER_CHANGED` and publishes it as the `dnd.state` state slot (see `wiki:docs/plans/state-sync.md`), so
  * the core keeps every other device's copy correct, including for devices that connect later. Nothing resends it.
  *
  * Control: registers a [MessageRouter] handler for `dnd.set` and calls `NotificationManager.setInterruptionFilter(...)` in

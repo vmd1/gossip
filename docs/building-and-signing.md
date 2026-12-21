@@ -139,7 +139,7 @@ soak, reconnect without a prompt, and revocation. It never touches a real phone 
 ## Relay (Mac)
 
 The Mac app can reach paired devices that are not on the same network through the relay (`relay/`,
-[plan](plans/relay.md)). It is off by default; **Settings… → Relay** has:
+plan (project wiki)). It is off by default; **Settings… → Relay** has:
 
 - the toggle "Relay (connect when not on the same network)"
 - an optional custom relay address (`wss://host`, validated: `wss://` only, no credentials, path or query; Return commits it)

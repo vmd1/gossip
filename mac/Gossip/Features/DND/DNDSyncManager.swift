@@ -22,7 +22,7 @@ import GossipCoreKit
 /// names.
 ///
 /// **Auto-reconciliation**: each device publishes its DND state as the `dnd.state` state
-/// slot (see `docs/plans/state-sync.md`), and a peer's state that disagrees with
+/// slot (see `wiki:docs/plans/state-sync.md`), and a peer's state that disagrees with
 /// `expectedState` is applied locally (same as `dnd.set`), so toggling either device's
 /// Focus/DND mirrors onto the other. The decisions (echo suppression, cooldown, the
 /// first-contact OR-merge) are the core's `Dnd`; this class only talks to the OS. This mirroring, plus running a Shortcut to apply a peer's request,

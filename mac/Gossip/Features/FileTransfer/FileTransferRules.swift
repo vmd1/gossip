@@ -1,6 +1,6 @@
 import Foundation
 
-/// The pure rules of file transfer (`docs/plans/file-transfer.md`), pinned by `schema/file-transfer-cases.json` and
+/// The pure rules of file transfer (`wiki:docs/plans/file-transfer.md`), pinned by `schema/file-transfer-cases.json` and
 /// mirrored by the Android app.
 enum FileTransferRules {
     static let chunkSize = 1_048_576

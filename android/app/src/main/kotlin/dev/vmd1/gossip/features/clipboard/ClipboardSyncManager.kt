@@ -28,7 +28,7 @@ private const val TAG = "ClipboardSyncManager"
 /**
  * Bidirectional clipboard sync between this Android device and the rest of the mesh —
  * plain text, which travels as the `clipboard.text` state slot (so the core keeps it correct
- * across reconnects, see `docs/plans/state-sync.md`), and images, which are `clipboard.update`
+ * across reconnects, see `wiki:docs/plans/state-sync.md`), and images, which are `clipboard.update`
  * messages whose bytes travel as a raw follow-up frame per `docs/wire-protocol.md`'s "Large
  * binary payloads" convention, relayed hop-by-hop alongside their metadata envelope — see
  * [TransportManager]'s receive loop.

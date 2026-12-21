@@ -17,7 +17,7 @@ data class DisplaySize(val width: Int, val height: Int, val rotation: Int)
 
 /**
  * Publishes this device's display size as the `control.display` state slot (see `schema/message-types.md` and
- * `docs/plans/state-sync.md`), so a Mac can draw an accurately shaped card in its Universal Control layout before any
+ * `wiki:docs/plans/state-sync.md`), so a Mac can draw an accurately shaped card in its Universal Control layout before any
  * control session exists. The core sends the slot to every device that connects later and repairs it periodically, so a
  * dropped send or a rotation that happened while disconnected heals itself; [publish] is called at start and on every
  * display change (rotation, resize) and is a no-op when the size is unchanged.
