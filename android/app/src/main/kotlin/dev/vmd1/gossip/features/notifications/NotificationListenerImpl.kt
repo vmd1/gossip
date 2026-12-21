@@ -220,7 +220,7 @@ class NotificationListenerImpl : NotificationListenerService() {
     }
 
     /** Reports which notifications are currently mirrored as the `notification.active` state slot (see
-     *  `docs/plans/state-sync.md`): the core sends it to every device that connects later and repairs it periodically, so a
+     *  `wiki:docs/plans/state-sync.md`): the core sends it to every device that connects later and repairs it periodically, so a
      *  receiver that missed a `notification.removed` drops its copy. Called after every post and removal, and when the
      *  listener connects; a no-op when the list is unchanged. A phone with more than [NotificationSyncPayload.MAX_IDS] active
      *  notifications reports nothing rather than a huge list, and receivers keep what they have. */

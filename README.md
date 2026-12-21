@@ -14,7 +14,7 @@ Direct on your local network, optionally relayed (end-to-end encrypted) when you
 [![Mac](https://github.com/vmd1/gossip/actions/workflows/mac.yml/badge.svg)](https://github.com/vmd1/gossip/actions/workflows/mac.yml)
 [![Android](https://github.com/vmd1/gossip/actions/workflows/android.yml/badge.svg)](https://github.com/vmd1/gossip/actions/workflows/android.yml)
 
-[**Download**](https://github.com/vmd1/gossip/releases/latest) · [Website](https://gossip.vmd1.dev) · [Getting started](docs/getting-started.md) · [FAQ](docs/faq.md) · [Roadmap](ROADMAP.md)
+[**Download**](https://github.com/vmd1/gossip/releases/latest) · [Website](https://gossip.vmd1.dev) · [Getting started](docs/getting-started.md) · [FAQ](docs/faq.md)
 
 <a href="site/video/gossip.mp4"><img src="site/video/gossip.gif" alt="Demo: a phone notification appears on the Mac and is answered inline, then the Mac's cursor moves onto the phone and turns on a setting" width="720"></a>
 <br><sub>Watch with sound: <a href="site/video/gossip.mp4">gossip.mp4</a></sub>
@@ -58,7 +58,7 @@ Direct on your local network, optionally relayed (end-to-end encrypted) when you
 <img src="site/img/relay-android.png" width="190" alt="Relay settings">
 </p>
 
-Every feature has its own per-device switch in Settings. How this compares with Apple Continuity, and what's coming next, is in the [roadmap](ROADMAP.md).
+Every feature has its own per-device switch in Settings. 
 
 ## Install
 
@@ -115,7 +115,7 @@ More in the [architecture overview](docs/architecture.md), the [relay threat mod
 | [Setting up Shizuku](docs/setup-shizuku.md): which features need it, how to start it | [Wire protocol](docs/wire-protocol.md): framing, handshake, relay |
 | [Universal Control](docs/universal-control.md): setup, shortcuts, limits | [Message types](schema/message-types.md): the registry both apps follow |
 | [FAQ](docs/faq.md) and [Troubleshooting](docs/troubleshooting.md) | [Building and signing](docs/building-and-signing.md): build, test, release |
-| [Relay](relay/README.md): run your own | [ADRs](docs/adr) and the [roadmap](ROADMAP.md) |
+| [Relay](relay/README.md): run your own | [ADRs](docs/adr) |
 
 <details>
 <summary><b>Repository layout</b></summary>

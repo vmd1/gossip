@@ -5,7 +5,7 @@
 - **What is Gossip?**
   - a Mac ↔ Android continuity app (it was called "Connect")
   - it links a Mac with Android phones and tablets: notification mirroring, clipboard, Do Not Disturb, media control, screen mirroring, Universal Control and more
-  - see the [feature list](../README.md#what-it-does) and the [roadmap](../ROADMAP.md)
+  - see the [feature list](../README.md#what-it-does)
 - **Is it free and open source?**
   - yes, under the [Apache 2.0 license](../LICENSE); issues and pull requests are welcome
 - **Which devices does it support?**
@@ -75,7 +75,7 @@
   - no; Universal Control goes Mac → Android only
 - **Does it work outside my home network?**
   - not directly: devices must be on the same network (or reachable through each other)
-  - for devices on another network, a **Fallback IP** (for example a Tailscale address) can be set per device in the Mac's device menu; a general off-network mode is on the [roadmap](../ROADMAP.md)
+  - for devices on another network, a **Fallback IP** (for example a Tailscale address) can be set per device in the Mac's device menu
 
 ## Everyday use
 

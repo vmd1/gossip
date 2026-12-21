@@ -19,7 +19,7 @@ object RelayEndpointPolicy {
     /**
      * THE ONE PLACE to set the relay directory's HTTPS URL: an endpoint returning JSON with a `relayServer` key that names
      * the current relay. While it is this placeholder the app does not poll at all (that is not an error): it just uses
-     * [DEFAULT_ORIGIN]. See `docs/plans/relay.md` "Relay directory".
+     * [DEFAULT_ORIGIN]. See `wiki:docs/plans/relay.md` "Relay directory".
      */
     const val DIRECTORY_ENDPOINT = "https://api.vmd1.dev/v1/config/gossip"
 

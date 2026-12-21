@@ -3,8 +3,8 @@
 The Rust workspace that holds the **sans-IO core** of the Gossip protocol, `gossip-core`, the code that must be
 byte-identical on every client. The Mac and Android apps still run their own Swift and Kotlin implementations; the
 core is verified against them (and against independently generated vectors) so it can replace them one layer at a
-time. See [`docs/plans/desktop-clients.md`](../docs/plans/desktop-clients.md) and
-[`docs/plans/relay.md`](../docs/plans/relay.md).
+time. See `wiki:docs/plans/desktop-clients.md` and
+`wiki:docs/plans/relay.md`.
 
 ## What is in `core`
 
@@ -38,7 +38,7 @@ warnings on .NET 10) including the callback interfaces.
 
 ## Relay (off-LAN)
 
-The core can join a topic on a relay (`relay/`, [`docs/plans/relay.md`](../docs/plans/relay.md), wire details in
+The core can join a topic on a relay (`relay/`, `wiki:docs/plans/relay.md`, wire details in
 [`docs/wire-protocol.md`](../docs/wire-protocol.md) "Relay transport") and run its normal Noise sessions to trusted peers
 through it. The shell only owns one WebSocket:
 
@@ -79,7 +79,7 @@ The relay address can move without an app release: the operator serves an HTTPS 
 Shell rules: HTTPS only, no redirect to another host, 10 s timeout, 64 KiB body cap, no cookies, credentials or
 identifiers (a generic `User-Agent` only); poll only while the relay is on; write the raw blob atomically (temp file,
 rename) only after it validated. Resolution order on each device: user custom URL (never read
-from the directory), cached/polled `relayServer`, built-in default. See [`docs/plans/relay.md`](../docs/plans/relay.md)
+from the directory), cached/polled `relayServer`, built-in default. See `wiki:docs/plans/relay.md`
 "Relay directory" for the threat reasoning.
 
 ### Running the live test against a real relay

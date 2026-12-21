@@ -67,7 +67,7 @@ final class MediaControlManager: ObservableObject {
     init(transportManager: TransportManager, identity: IdentityKeyStore = .shared) {
         self.transportManager = transportManager
         self.identity = identity
-        // Now-playing is a synchronised state slot (`media.nowplaying`, see `docs/plans/state-sync.md`): the core keeps it
+        // Now-playing is a synchronised state slot (`media.nowplaying`, see `wiki:docs/plans/state-sync.md`): the core keeps it
         // correct across reconnects and drops it when the phone clears it, so there is no resync or expiry logic here.
         transportManager.addOnStateChanged { [weak self] change in
             guard change.slot == MediaMessageType.nowPlayingSlot else { return }

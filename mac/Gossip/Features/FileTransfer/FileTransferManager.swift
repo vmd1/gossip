@@ -20,7 +20,7 @@ struct FileTransferInfo: Equatable {
     let bytes: Int64
 }
 
-/// File transfer (`docs/plans/file-transfer.md`, `schema/message-types.md`'s `file.*` rows): the Mac half of the protocol the
+/// File transfer (`wiki:docs/plans/file-transfer.md`, `schema/message-types.md`'s `file.*` rows): the Mac half of the protocol the
 /// Windows and Android apps speak. The receiver must accept every offer; chunks are 1 MiB raw frames written at offset
 /// `index * chunkSize` (a repeat is harmless); `file.accept(next)` is both the answer and the resume request; the sender
 /// re-offers on every fresh connection and every 30 s while unanswered. Every handler is idempotent.

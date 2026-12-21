@@ -38,7 +38,7 @@ interface FileSource {
 }
 
 /**
- * File transfer (`docs/plans/file-transfer.md`, `schema/message-types.md`'s `file.*` rows), the Android half of the protocol
+ * File transfer (`wiki:docs/plans/file-transfer.md`, `schema/message-types.md`'s `file.*` rows), the Android half of the protocol
  * the Windows app already speaks. The receiver must accept every offer; chunks are 1 MiB raw frames written at offset
  * `index * chunkSize` (a repeat is harmless); `file.accept(next)` is both the answer and the resume request; the sender
  * re-offers on every fresh connection and every 30 s while unanswered. Every handler is idempotent.

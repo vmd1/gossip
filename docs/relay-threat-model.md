@@ -1,6 +1,6 @@
 # Relay threat model
 
-Applies to the topic-hub relay in `relay/` ([plan](plans/relay.md), [README](../relay/README.md)). Status: implemented in the server, the Rust core client and the Mac and Android shells.
+Applies to the topic-hub relay in `relay/` (plan (project wiki), [README](../relay/README.md)). Status: implemented in the server, the Rust core client and the Mac and Android shells.
 
 ## Assets and trust
 
@@ -40,7 +40,7 @@ The relay is untrusted for content and trusted only for availability and for not
 
 **Operator-side compromise of logs.** Only event names, counters and coarse reasons are logged, with IPs truncated to /24 (v4) or /48 (v6). No payloads, tags, topic ids or key hashes are logged. Metrics are counters without identifiers and are served only on an ops-only listener (disabled by default on the public port).
 
-**Compromised or malicious relay directory.** Devices learn the current relay from a small HTTPS JSON document (`relayServer`; see [plan](plans/relay.md) "Relay directory"). The directory is trusted to name the relay: whichever `wss://` host it gives is used, with no host restriction. If that endpoint, its TLS certificate or its DNS is compromised, the attacker can point devices at a relay of their choosing. Traffic stays end-to-end Noise with keys pinned at pairing, so a rogue relay cannot read, forge or splice it; it sees metadata only (IPs, timing, volume) and can drop or delay traffic. An unreachable or garbage-serving directory is harmless: failed and unparsable fetches never replace or clear the cache. Polling sends nothing identifying (no device id, no custom headers), is rate limited (6 h period, 1 to 30 min backoff, one extra poll per 10 min on relay connect failure), and fetches are size and time capped (64 KiB, 10 s). A user's explicit custom relay URL overrides the directory on that device; it is never read from the directory.
+**Compromised or malicious relay directory.** Devices learn the current relay from a small HTTPS JSON document (`relayServer`; see plan (project wiki) "Relay directory"). The directory is trusted to name the relay: whichever `wss://` host it gives is used, with no host restriction. If that endpoint, its TLS certificate or its DNS is compromised, the attacker can point devices at a relay of their choosing. Traffic stays end-to-end Noise with keys pinned at pairing, so a rogue relay cannot read, forge or splice it; it sees metadata only (IPs, timing, volume) and can drop or delay traffic. An unreachable or garbage-serving directory is harmless: failed and unparsable fetches never replace or clear the cache. Polling sends nothing identifying (no device id, no custom headers), is rate limited (6 h period, 1 to 30 min backoff, one extra poll per 10 min on relay connect failure), and fetches are size and time capped (64 KiB, 10 s). A user's explicit custom relay URL overrides the directory on that device; it is never read from the directory.
 
 ## Cryptographic notes
 

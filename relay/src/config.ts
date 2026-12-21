@@ -1,7 +1,7 @@
 /**
  * Single place where every tunable lives. Every value can be overridden by an
  * environment variable; defaults are starting values to tune against load
- * tests (see docs/plans/relay.md).
+ * tests (see wiki:docs/plans/relay.md).
  */
 
 export interface RelayConfig {

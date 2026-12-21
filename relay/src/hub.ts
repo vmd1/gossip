@@ -1,6 +1,6 @@
 /**
  * Topic hub. Devices of one mesh join one topic and exchange opaque binary
- * frames routed by a cleartext 8-byte route tag. See docs/plans/relay.md and
+ * frames routed by a cleartext 8-byte route tag. See wiki:docs/plans/relay.md and
  * relay/README.md.
  */
 import { existsSync } from "node:fs";

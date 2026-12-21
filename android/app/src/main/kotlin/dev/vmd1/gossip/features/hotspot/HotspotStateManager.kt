@@ -36,7 +36,7 @@ data class HotspotState(val enabled: Boolean, val ssid: String? = null)
  *
  * Reporting (phone only): observes `WifiManager.WIFI_AP_STATE_CHANGED_ACTION` — a public broadcast any app can register a
  * runtime receiver for, no special permission needed to *observe* it (unlike reading the SSID, which still goes through
- * [HotspotCredentialReader]'s Shizuku-gated path when available). The core's state sync (`docs/plans/state-sync.md`) sends
+ * [HotspotCredentialReader]'s Shizuku-gated path when available). The core's state sync (`wiki:docs/plans/state-sync.md`) sends
  * the slot to every device that connects later and repairs it periodically, so nothing here resends it.
  *
  * Receiving (all device types): last-write-wins per sender, idempotent — the per-sender map is the core's `HotspotStates`.

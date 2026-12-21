@@ -213,7 +213,7 @@ final class EmulatorE2ETests: XCTestCase {
         lock.lock(); let fromAndroid = raws.first { $0.0.type == "e2e.rawfromandroid" }; lock.unlock()
         XCTAssertEqual(fromAndroid?.1, Data((0..<200_000).map { UInt8(truncatingIfNeeded: $0 &* 31 &+ 7) }), "the raw frame arrives intact with its envelope")
 
-        // ---- 3b. File transfer on the real transports, both directions (docs/plans/file-transfer.md). ----
+        // ---- 3b. File transfer on the real transports, both directions (wiki:docs/plans/file-transfer.md). ----
         let filesDir = FileManager.default.temporaryDirectory.appendingPathComponent("e2e-files-\(UUID().uuidString)")
         try FileManager.default.createDirectory(at: filesDir, withIntermediateDirectories: true)
         defer { try? FileManager.default.removeItem(at: filesDir) }

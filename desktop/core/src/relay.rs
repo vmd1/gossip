@@ -1,5 +1,5 @@
 //! The relay client: pure helpers that match `schema/conformance/relay-vectors.json` byte for byte, and the sans-IO
-//! [`RelayClient`] state machine that joins a topic on a relay (`relay/`, `docs/plans/relay.md`).
+//! [`RelayClient`] state machine that joins a topic on a relay (`relay/`, `wiki:docs/plans/relay.md`).
 //!
 //! The shell owns exactly one WebSocket. It reports what happened (`socket_opened`, text and binary messages,
 //! `socket_closed`) and executes the [`RelayOut`] values that come back. Nothing here reads a clock or an RNG: time

@@ -1,5 +1,5 @@
 //! The mesh topic: the shared `(topicSecret, epoch)` that names this mesh's rendezvous on the relay
-//! (`mesh.topic`, `docs/plans/relay.md`). Pure data and ordering rules; the engine decides when to send and apply.
+//! (`mesh.topic`, `wiki:docs/plans/relay.md`). Pure data and ordering rules; the engine decides when to send and apply.
 //!
 //! Convergence rule: the highest `epoch` wins; on an equal epoch the larger `SHA-256(topicSecret)` wins. Every
 //! device applies the same total order, so they settle on one topic without flapping, and re-applying a message
