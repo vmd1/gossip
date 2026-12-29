@@ -6,7 +6,7 @@ import GossipCoreKit
 /// advertises `tag(beaconKey, window)` — 8 bytes of HMAC-SHA256 over a 1-minute time window — and only
 /// devices it has shared its `beaconKey` with (over the Noise-encrypted mesh, see `BeaconKeyManager`)
 /// can recognise it. Android has the same functions (`BeaconTag.kt`); both are checked against
-/// `schema/ble-beacon-vectors.json`. See `docs/ble-proximity-protocol.md`.
+/// `schema/ble-beacon-vectors.json`. See `wiki:docs/ble-proximity-protocol.md`.
 enum BeaconTag {
     // The tag function and the window are the core's (`desktop/core/src/crypto/beacon.rs`), shared with every platform.
     static let windowSeconds: UInt64 = 60

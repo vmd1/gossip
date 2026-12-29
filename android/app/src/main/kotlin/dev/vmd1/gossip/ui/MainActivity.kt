@@ -145,7 +145,7 @@ class MainActivity : ComponentActivity() {
         // which this app has no API to query) — notificationPermissionGranted's `true`
         // default is correct as-is here.
 
-        // BLE proximity (see docs/ble-proximity-protocol.md) needs BLUETOOTH_SCAN or
+        // BLE proximity (see wiki:docs/ble-proximity-protocol.md) needs BLUETOOTH_SCAN or
         // BLUETOOTH_ADVERTISE depending on this device's role, both runtime-dangerous
         // permissions on API 31+. Request both regardless of role — harmless to hold
         // the one this device's role doesn't use, and simpler than branching here.
@@ -289,7 +289,7 @@ class MainActivity : ComponentActivity() {
 
     /** Sends a signed `hotspot.toggle_request` to [deviceId] over BLE GATT, and on a
      *  successful response carrying credentials, joins that network automatically. See
-     *  `docs/ble-hotspot-protocol.md`. Feedback is a plain `Toast` — this is the
+     *  `wiki:docs/ble-hotspot-protocol.md`. Feedback is a plain `Toast` — this is the
      *  feature's first cut of UI, not a polished flow (no persistent "connecting..."
      *  indicator, no retry). */
     private fun requestHotspot(deviceId: String, enable: Boolean) {

@@ -1,6 +1,6 @@
 //! The mesh forwarding rules: de-duplication, deliver-vs-forward, and hop budgets.
 //!
-//! A flood-forward with a hop budget, not a routing table (`docs/wire-protocol.md`, "Multi-hop relay"). Every
+//! A flood-forward with a hop budget, not a routing table (`wiki:docs/wire-protocol.md`, "Multi-hop relay"). Every
 //! device runs the same decision on each envelope it receives; forwarding re-encrypts under each next hop's own
 //! Noise session, which is the engine's job, not this module's.
 

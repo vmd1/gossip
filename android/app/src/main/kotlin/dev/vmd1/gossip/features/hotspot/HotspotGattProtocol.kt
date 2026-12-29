@@ -20,7 +20,7 @@ import java.security.SecureRandom
 import java.util.UUID
 
 /**
- * Wire-level contract for Instant Hotspot's BLE GATT control channel (`docs/ble-hotspot-protocol.md`). It travels over a raw
+ * Wire-level contract for Instant Hotspot's BLE GATT control channel (`wiki:docs/ble-hotspot-protocol.md`). It travels over a raw
  * GATT service, not the Noise-encrypted mesh, since the point of Instant Hotspot is reaching a device with no IP
  * connectivity at all.
  *

@@ -16,7 +16,7 @@ struct HotspotState {
 /// no sender-side counterpart here (unlike `HotspotStateManager.kt`'s phone-only reporting path). Tracks every trusted
 /// phone's last-reported hotspot on/off state for UI (a hotspot icon next to that phone's row in `MenuBarView`),
 /// distinct from, and much simpler than, the BLE GATT `hotspot.toggle_request`/`hotspot.status` exchange
-/// (`docs/ble-hotspot-protocol.md`) — this is a live-state convenience signal for a phone this Mac already has a mesh
+/// (`wiki:docs/ble-hotspot-protocol.md`) — this is a live-state convenience signal for a phone this Mac already has a mesh
 /// connection to.
 ///
 /// Last-write-wins per sender and idempotent; the per-sender map is the core's `HotspotStates`, and the core's state sync

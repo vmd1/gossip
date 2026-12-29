@@ -6,7 +6,7 @@ import CryptoKit
 /// the envelope's canonical form, so a relay (or anyone on the path) can't forge or
 /// re-target a message "from" another device. `ttl` is excluded because every relaying hop
 /// decrements it. Android has the same canonicalisation (`EnvelopeSigning.kt`); both are
-/// checked against `schema/envelope-signing-vectors.json`. See `docs/wire-protocol.md`.
+/// checked against `schema/envelope-signing-vectors.json`. See `wiki:docs/wire-protocol.md`.
 enum EnvelopeSigning {
     static let domain = "gossip-envelope-v1\n"
 

@@ -17,7 +17,7 @@ import java.util.Base64
  * canonical form, so a relay (or anyone on the path) can't forge or re-target a message
  * "from" another device. `ttl` is excluded because every relaying hop decrements it. Mac has
  * the same canonicalisation (`EnvelopeSigning.swift`); both are checked against
- * `schema/envelope-signing-vectors.json`. See `docs/wire-protocol.md`.
+ * `schema/envelope-signing-vectors.json`. See `wiki:docs/wire-protocol.md`.
  */
 object EnvelopeSigning {
     private const val DOMAIN = "gossip-envelope-v1\n"

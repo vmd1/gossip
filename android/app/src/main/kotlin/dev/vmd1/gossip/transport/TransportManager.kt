@@ -185,7 +185,7 @@ class TransportManager(
      *  whose `hasRawFollowup` is `true`, once its raw binary frame has arrived — pairs
      *  the metadata [Envelope] with the raw bytes so a feature manager (e.g.
      *  [dev.vmd1.gossip.features.clipboard.ClipboardSyncManager] for image sync) can
-     *  consume both together. See `docs/wire-protocol.md`'s "Large binary payloads"
+     *  consume both together. See `wiki:docs/wire-protocol.md`'s "Large binary payloads"
      *  section. Single-subscriber, like [onUntrustedHandshake]/[onNewDevicePaired]. */
     var onRawFrameReceived: ((Envelope, ByteArray) -> Unit)? = null
 

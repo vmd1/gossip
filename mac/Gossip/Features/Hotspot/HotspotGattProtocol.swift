@@ -3,7 +3,7 @@ import CryptoKit
 import CoreBluetooth
 import GossipCoreKit
 
-/// Wire-level contract for Instant Hotspot's BLE GATT control channel — see `docs/ble-hotspot-protocol.md`. This travels over a
+/// Wire-level contract for Instant Hotspot's BLE GATT control channel — see `wiki:docs/ble-hotspot-protocol.md`. This travels over a
 /// raw GATT service, not the Noise-encrypted Wi-Fi mesh transport, since the whole point of Instant Hotspot is reaching a device
 /// with no IP connectivity at all.
 ///

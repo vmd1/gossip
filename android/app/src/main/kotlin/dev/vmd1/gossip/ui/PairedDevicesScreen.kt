@@ -330,7 +330,7 @@ private fun DeviceSettingsDialog(
                 FallbackHostField(text = fallbackText, onTextChange = { fallbackText = it }, onCommit = ::saveFallback)
 
                 // Per-pair, BLE-driven: lock this specific Mac/tablet when this (phone) device
-                // leaves its BLE range (see docs/ble-proximity-protocol.md / schema/message-
+                // leaves its BLE range (see wiki:docs/ble-proximity-protocol.md / schema/message-
                 // types.md's lock_on_leave.config). Only meaningful when I'm a phone (only
                 // phones are BLE-detectable — see BLEProximityMonitor's role split) and the
                 // target isn't a phone (nothing locks a phone this way).

@@ -14,7 +14,7 @@ import kotlinx.serialization.json.JsonObject
  * bytes) — distinct from [noise]'s X25519 key-agreement key. Carried here so the
  * receiver can populate `TrustedDevice.signingPublicKey` the moment a device is
  * paired/reconnected, since neither side otherwise has anywhere to learn a peer's
- * signing key (see `docs/ble-hotspot-protocol.md`'s "GATT request authentication"
+ * signing key (see `wiki:docs/ble-hotspot-protocol.md`'s "GATT request authentication"
  * design point — signed hotspot requests depend on this being populated).
  */
 @Serializable

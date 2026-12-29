@@ -14,7 +14,7 @@ struct HandshakePeerInfo {
 }
 
 /// Owns the sockets to every trusted peer device simultaneously (a mesh, not a single pair) — see
-/// `docs/adr/0002-device-group-addressing.md` and the mesh-support ADR.
+/// `wiki:docs/adr/0002-device-group-addressing.md` and the mesh-support ADR.
 ///
 /// The protocol itself lives in the Rust engine (`desktop/core`, reached only through `CoreBridge`): the Noise_IK
 /// handshake and transport, framing, envelope signing/verification, de-duplication, the deliver-vs-forward decision
@@ -95,7 +95,7 @@ final class TransportManager: ObservableObject {
     /// `hasRawFollowup` is `true`, once its raw binary frame has arrived — pairs the
     /// metadata `Envelope` with the raw `Data` so a feature manager (e.g.
     /// `ClipboardSyncManager` for image sync) can consume both together. See
-    /// `docs/wire-protocol.md`'s "Large binary payloads" section.
+    /// `wiki:docs/wire-protocol.md`'s "Large binary payloads" section.
     var onRawFrameReceived: ((Envelope, Data) -> Void)?
 
     /// Raw follow-up handlers keyed by envelope `type` (`clipboard.update`, `file.chunk`), so several features can each
@@ -489,7 +489,7 @@ final class TransportManager: ObservableObject {
     /// `SyncForegroundService.runFallbackDialLoop`. Both sides normally rely on
     /// LAN-only discovery (Mac browses, Android just listens); this is what makes
     /// reconnecting possible at all once the two devices aren't on the same LAN/mDNS
-    /// domain. See `TrustedDevice.fallbackHost` and `docs/wire-protocol.md`.
+    /// domain. See `TrustedDevice.fallbackHost` and `wiki:docs/wire-protocol.md`.
     func connect(toFallbackHost host: String, port: NWEndpoint.Port = TransportManager.defaultPort,
                  remoteStaticKey: Curve25519.KeyAgreement.PublicKey, deviceId: String) {
         let endpoint = NWEndpoint.hostPort(host: NWEndpoint.Host(host), port: port)

@@ -66,7 +66,7 @@ class NotificationListenerImpl : NotificationListenerService() {
     private var scope: CoroutineScope? = null
 
     /** Acts on each `notification.reply` attempt once. A duplicate delivery (retry, relay race, mesh dedupe-cache eviction —
-     *  see `docs/wire-protocol.md`'s "De-duplication" section) must not fire the source app's own `PendingIntent` twice, since
+     *  see `wiki:docs/wire-protocol.md`'s "De-duplication" section) must not fire the source app's own `PendingIntent` twice, since
      *  that sends the same reply text into a real conversation a second time. The bounded recently-handled cache keyed by the
      *  per-attempt `attemptId` (not the notification `id`, which is reused across distinct replies) is the core's `ReplyGuard`
      *  (`desktop/core/src/features/notifications.rs`), shared with every platform. */

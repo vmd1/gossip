@@ -228,7 +228,7 @@ struct ConnectApp: App {
         // connected/handshaking, and only if the user configured a fallback address for a
         // trusted device (Trusted Devices list in the menu), periodically dial it directly on
         // the fixed port, bypassing discovery. See `TrustedDevice.fallbackHost` and
-        // `docs/wire-protocol.md`.
+        // `wiki:docs/wire-protocol.md`.
         // Dials *every* trusted device with a configured fallback host that
         // isn't already connected — not just the first one found while fully
         // idle. With a mesh, this Mac may already be connected to some
@@ -253,7 +253,7 @@ struct ConnectApp: App {
         // laptop+phone glyph — the app is fundamentally a multi-device mesh now (Mac,
         // phones, tablets all trusting each other), not just a two-device Mac↔phone
         // pairing, and a mesh/network-shaped SF Symbol reads that way at a glance. Stays
-        // an SF Symbol per docs/design-system.md's "no custom icon assets" convention —
+        // an SF Symbol per wiki:docs/design-system.md's "no custom icon assets" convention —
         // only the actual app icon (Assets.xcassets/AppIcon) needed a custom asset,
         // since there's no SF Symbol usable as a full app icon.
         MenuBarExtra("Gossip", systemImage: "point.3.connected.trianglepath.dotted") {
