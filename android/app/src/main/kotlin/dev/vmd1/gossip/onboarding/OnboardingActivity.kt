@@ -245,7 +245,7 @@ private fun OnboardingFlow(
             )
             Text("Set up Gossip", style = MaterialTheme.typography.headlineMedium)
 
-            // Cross-fade between steps rather than an instant cut, per `docs/design-system.md`'s
+            // Cross-fade between steps rather than an instant cut, per `wiki:docs/design-system.md`'s
             // motion guidance (a real state change — the user just tapped Continue/a permission
             // changed — should read as the UI responding, not just re-rendering).
             //
@@ -278,7 +278,7 @@ private fun OnboardingFlow(
                             shizukuState = shizukuStateProvider(),
                             onRequestShizuku = onRequestShizuku,
                             // Only a phone can ever provide Instant Hotspot (see
-                            // docs/ble-hotspot-protocol.md's "GATT roles") — the
+                            // wiki:docs/ble-hotspot-protocol.md's "GATT roles") — the
                             // hotspot-mechanism probe step is meaningless for a
                             // tablet/anything else, which never calls
                             // TetherHelper.setHotspotEnabled as a provider.

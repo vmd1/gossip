@@ -22,7 +22,7 @@ private const val TAG = "HotspotGattServer"
 
 /**
  * The GATT *peripheral* (server) side of Instant Hotspot's control channel — phone-only,
- * per `docs/ble-hotspot-protocol.md`'s "GATT roles" (a phone is always the server; the
+ * per `wiki:docs/ble-hotspot-protocol.md`'s "GATT roles" (a phone is always the server; the
  * client role is generic over requester device type). Started unconditionally alongside
  * [dev.vmd1.gossip.features.proximity.BLEProximityMonitor]'s advertising (cheap to have
  * registered; the *capability bit* in the advertisement, not this server's presence, is

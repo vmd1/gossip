@@ -35,7 +35,7 @@ struct OnboardingView: View {
                 .bold()
 
             // Cross-fade between steps rather than an instant cut, per
-            // `docs/design-system.md`'s motion guidance — a real state change (the user
+            // `wiki:docs/design-system.md`'s motion guidance — a real state change (the user
             // just clicked Continue) should read as the UI responding, not just
             // re-rendering.
             Group {

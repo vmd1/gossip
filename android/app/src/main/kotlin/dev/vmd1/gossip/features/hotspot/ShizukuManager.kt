@@ -13,7 +13,7 @@ import rikka.shizuku.ShizukuProvider
  * of Instant Hotspot that needs Shizuku at all: on Android 16+, `TetheringManager.
  * startTethering` requires the signature-only `TETHER_PRIVILEGED` permission, which
  * neither `WRITE_SECURE_SETTINGS` nor plain shell grants satisfy (confirmed exhaustively —
- * see `TetherHelper.kt`'s doc comment and `docs/ble-hotspot-protocol.md`). Shizuku gives
+ * see `TetherHelper.kt`'s doc comment and `wiki:docs/ble-hotspot-protocol.md`). Shizuku gives
  * this app a shell-UID Binder handle, and calling the raw hidden tethering AIDL interface
  * with the caller package spoofed as `"com.android.shell"` satisfies whatever check
  * rejects a normal app's own identity — the same technique the real, currently-maintained

@@ -7,7 +7,7 @@ import Foundation
 /// message and the total), applies revocations (clamping `revokedAt`, dropping the connection), replies to a peer that
 /// still introduces a revoked device, and decides when the roster is due (on every fresh connection and every five
 /// minutes). When its trust changes it reports a snapshot, which `TransportManager` applies to `TrustedDevicesStore`.
-/// See `docs/wire-protocol.md` and `schema/message-types.md`.
+/// See `wiki:docs/wire-protocol.md` and `schema/message-types.md`.
 ///
 /// What is left here is the one thing the engine cannot know: when a brand-new pairing happened, so the rest of the
 /// mesh learns about the new device now instead of at the next resync, and the UI's "Forget" action.

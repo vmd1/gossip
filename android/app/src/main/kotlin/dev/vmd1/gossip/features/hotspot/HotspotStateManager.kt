@@ -31,7 +31,7 @@ data class HotspotState(val enabled: Boolean, val ssid: String? = null)
  * Implements the `hotspot.state` state slot: publishes this **phone's** own Instant Hotspot on/off state, and tracks every
  * trusted phone's last-reported state for UI (a hotspot icon next to that phone's row, on every device — Mac, tablets, and
  * other phones alike). Distinct from, and much simpler than, the BLE GATT `hotspot.toggle_request`/`hotspot.status`
- * exchange (`docs/ble-hotspot-protocol.md`) — this is a live-state convenience signal for devices that already have a mesh
+ * exchange (`wiki:docs/ble-hotspot-protocol.md`) — this is a live-state convenience signal for devices that already have a mesh
  * connection to the reporting phone, not a way to reach one that doesn't.
  *
  * Reporting (phone only): observes `WifiManager.WIFI_AP_STATE_CHANGED_ACTION` — a public broadcast any app can register a

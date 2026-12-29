@@ -32,7 +32,7 @@ import java.util.concurrent.ConcurrentHashMap
 
 /**
  * Detects when a specific trusted device is within confirmed BLE range — the shared
- * primitive behind lock-on-leave and Instant Hotspot (see `docs/ble-proximity-protocol.md`
+ * primitive behind lock-on-leave and Instant Hotspot (see `wiki:docs/ble-proximity-protocol.md`
  * for the wire-level advertisement format and threshold rationale). Generic over
  * [DeviceType] in spirit even though, today, only two roles exist: phones advertise,
  * everything else (tablets today; a future WearOS watch could go either way) scans.
@@ -118,7 +118,7 @@ class BLEProximityMonitor(
      *  advertises, per the role split below) can run this on demand *in addition to*
      *  its own advertising, to look for a nearby phone offering Instant Hotspot. See
      *  the "any device without internet should be able to request... from any nearby
-     *  opted-in phone" requirement in `docs/ble-hotspot-protocol.md`'s handoff notes —
+     *  opted-in phone" requirement in `wiki:docs/ble-hotspot-protocol.md`'s handoff notes —
      *  this is the phone-as-requester half of that; Mac/tablets need no equivalent
      *  extra scan since they already scan continuously as their normal role. */
     private var requestScanCallback: ScanCallback? = null
@@ -222,7 +222,7 @@ class BLEProximityMonitor(
         // Byte 10: capability flags. Bit 0 = hotspot available (willing to provide),
         // bit 1 = hotspot currently on. A single extra byte fits comfortably in the
         // legacy 31-byte budget alongside the existing 14-byte AD structure (see
-        // docs/ble-proximity-protocol.md's budget math) — no need for a second AD
+        // wiki:docs/ble-proximity-protocol.md's budget math) — no need for a second AD
         // structure or a GATT connection just to advertise these bits, which is the
         // whole point: a requester can see "does this nearby phone offer/currently run
         // hotspot" from the scan alone, and — unlike `hotspot.state_update`'s mesh

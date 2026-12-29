@@ -23,7 +23,7 @@ import uniffi.gossip_ffi.lockOnLeaveSlot
  * Tablet-side counterpart to Mac's `LockOnLeaveManager.swift` — implements the receiving and acting half of the
  * `lock_on_leave.config` state slot (see `schema/message-types.md`): a phone publishes which computers it arms, and a Mac or
  * tablet that is armed locks itself when that phone leaves BLE range. No message is needed for the trigger itself: this
- * device is always the BLE central for phones (`docs/ble-proximity-protocol.md`), so it already knows directly, via
+ * device is always the BLE central for phones (`wiki:docs/ble-proximity-protocol.md`), so it already knows directly, via
  * [BLEProximityMonitor], the instant a specific trusted phone leaves confirmed range.
  *
  * Fires **once per range-loss transition**, not on every tick while a device stays out of range, and enforces a cooldown per

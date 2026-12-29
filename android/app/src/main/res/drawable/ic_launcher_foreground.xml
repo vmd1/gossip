@@ -5,7 +5,7 @@
      which is what reads as "mesh" rather than "simple pentagon outline") kept within
      Android's adaptive-icon safe zone (centered, radius well under 33dp of the 54dp
      half-canvas) so nothing clips under any launcher's mask shape. Mirrors
-     mac/Gossip/Assets.xcassets's app icon design — see docs/design-system.md for the
+     mac/Gossip/Assets.xcassets's app icon design — see wiki:docs/design-system.md for the
      accent color (background) this pairs with. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"

@@ -1,4 +1,4 @@
-//! Wire contract of Instant Hotspot's BLE GATT control channel (`docs/ble-hotspot-protocol.md`).
+//! Wire contract of Instant Hotspot's BLE GATT control channel (`wiki:docs/ble-hotspot-protocol.md`).
 //!
 //! This is not the Noise mesh: it must work with a phone that has no IP connectivity at all, so requests and
 //! responses are small signed JSON documents sent in 19-byte chunks over a raw GATT service. The Swift, Kotlin and

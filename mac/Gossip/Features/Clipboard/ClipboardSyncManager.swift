@@ -4,7 +4,7 @@ import GossipCoreKit
 
 /// Bidirectional clipboard sync between this Mac and the rest of the mesh: plain text, which travels as the
 /// `clipboard.text` state slot (so the core keeps it correct across reconnects, see `wiki:docs/plans/state-sync.md`), and images,
-/// which are `clipboard.update` messages whose bytes travel as a raw follow-up frame per `docs/wire-protocol.md`'s "Large
+/// which are `clipboard.update` messages whose bytes travel as a raw follow-up frame per `wiki:docs/wire-protocol.md`'s "Large
 /// binary payloads" convention, relayed hop-by-hop alongside their metadata envelope.
 ///
 /// `NSPasteboard` has no push/change-notification API, so this manager polls `NSPasteboard.general.changeCount` on a timer

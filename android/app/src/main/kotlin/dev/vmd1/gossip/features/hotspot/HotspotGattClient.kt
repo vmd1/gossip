@@ -22,7 +22,7 @@ private const val TAG = "HotspotGattClient"
  * The GATT *central* (client) side of Instant Hotspot's control channel — used by a
  * requesting Mac/tablet (from their normal continuous-scan role) or a requesting phone
  * (from [dev.vmd1.gossip.features.proximity.BLEProximityMonitor.startHotspotRequestScan]'s
- * on-demand role); see `docs/ble-hotspot-protocol.md`'s "GATT roles". Only ever connects
+ * on-demand role); see `wiki:docs/ble-hotspot-protocol.md`'s "GATT roles". Only ever connects
  * to a `providerId` the caller has already confirmed both trusted and nearby.
  */
 class HotspotGattClient(

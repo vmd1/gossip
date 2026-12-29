@@ -13,7 +13,7 @@ private const val TAG = "HotspotAutoConnect"
 
 /**
  * Joins a Wi-Fi network given SSID+passphrase credentials received over Instant
- * Hotspot's GATT channel (`docs/ble-hotspot-protocol.md`) — the requesting side's half
+ * Hotspot's GATT channel (`wiki:docs/ble-hotspot-protocol.md`) — the requesting side's half
  * of credential auto-connect, for an Android **tablet or phone** requester (Mac's
  * equivalent is `HotspotAutoConnect.swift`/`CWInterface.associate`).
  *

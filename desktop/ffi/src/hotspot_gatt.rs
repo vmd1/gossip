@@ -1,4 +1,4 @@
-//! Instant Hotspot's BLE GATT control channel (`docs/ble-hotspot-protocol.md`): signed request and status
+//! Instant Hotspot's BLE GATT control channel (`wiki:docs/ble-hotspot-protocol.md`): signed request and status
 //! documents, credential encryption, chunking and the provider-side admission gate.
 
 use std::sync::{Arc, Mutex, MutexGuard};

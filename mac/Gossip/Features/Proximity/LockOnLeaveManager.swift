@@ -4,7 +4,7 @@ import GossipCoreKit
 
 /// Implements the Android-facing half of the `lock_on_leave.config` state slot (see
 /// `schema/message-types.md`) and the actual lock trigger. No message is needed for the
-/// trigger itself: the Mac is always the BLE central for phones (`docs/ble-proximity-protocol.md`),
+/// trigger itself: the Mac is always the BLE central for phones (`wiki:docs/ble-proximity-protocol.md`),
 /// so it already knows directly, via `BLEProximityMonitor`, the instant a specific trusted
 /// phone leaves confirmed range — the slot only lists which computers a phone armed.
 ///

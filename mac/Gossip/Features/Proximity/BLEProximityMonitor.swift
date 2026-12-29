@@ -4,7 +4,7 @@ import CryptoKit
 import Combine
 
 /// Detects when a specific trusted device is within confirmed BLE range — the shared
-/// primitive behind lock-on-leave and Instant Hotspot (see `docs/ble-proximity-protocol.md`
+/// primitive behind lock-on-leave and Instant Hotspot (see `wiki:docs/ble-proximity-protocol.md`
 /// for the wire-level advertisement format and threshold rationale). Generic over
 /// `DeviceType` in spirit even though, today, Mac only ever plays the central/scanning
 /// role: it never advertises, so this type has no peripheral-manager half.
@@ -32,7 +32,7 @@ final class BLEProximityMonitor: NSObject, ObservableObject, CBCentralManagerDel
     @Published private(set) var nearbyDeviceIds: Set<String> = []
 
     /// Last-observed "hotspot available" capability bit (advertisement byte 12 — see
-    /// `docs/ble-proximity-protocol.md`) per scanned `deviceId`. Not proximity-debounced
+    /// `wiki:docs/ble-proximity-protocol.md`) per scanned `deviceId`. Not proximity-debounced
     /// like `nearbyDeviceIds` — a capability signal doesn't need the same debounce a
     /// presence signal does — so combine with `nearbyDeviceIds` to answer "is this
     /// specific *nearby* device offering hotspot right now." Cleared the moment a

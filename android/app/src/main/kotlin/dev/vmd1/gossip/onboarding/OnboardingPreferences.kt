@@ -31,7 +31,7 @@ class OnboardingPreferences internal constructor(private val prefs: SharedPrefer
         set(value) = prefs.edit().putString(KEY_PREFERRED_HOTSPOT_MECHANISM, value).apply()
 
     /** Whether this **phone** offers itself as an Instant Hotspot source to nearby
-     *  requesting devices (see `docs/ble-hotspot-protocol.md`) — a phone-only setting
+     *  requesting devices (see `wiki:docs/ble-hotspot-protocol.md`) — a phone-only setting
      *  (tablets/Mac never provide, only request), off by default since it flips on
      *  cellular data and battery use for a phone that might not want to volunteer.
      *  Gates both the BLE advertisement's "hotspot available" capability bit and the

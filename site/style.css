@@ -1,4 +1,4 @@
-/* Gossip site — follows docs/design-system.md: system blue accent, system fonts,
+/* Gossip site — follows wiki:docs/design-system.md: system blue accent, system fonts,
    4/8/12–16/24 spacing, no looping animation, light + dark via system preference. */
 :root {
   color-scheme: light dark;

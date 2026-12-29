@@ -9,7 +9,7 @@ import rikka.shizuku.SystemServiceHelper
 
 /**
  * Reads this phone's *active* hotspot SSID/passphrase so they can be handed to a
- * requesting device for auto-connect (`docs/ble-hotspot-protocol.md`'s credential
+ * requesting device for auto-connect (`wiki:docs/ble-hotspot-protocol.md`'s credential
  * auto-connect design). `WifiManager.getSoftApConfiguration()` (API 30+) is the real API
  * for this, but it and `SoftApConfiguration` itself are `@SystemApi` — not in the public
  * SDK stub jar at all (a direct typed call fails to *compile* against `compileSdk 36`'s

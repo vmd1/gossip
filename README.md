@@ -45,21 +45,6 @@ Direct on your local network, optionally relayed (end-to-end encrypted) when you
 | 🔁 | **Android to Android mirroring** | Mirror and control a phone or tablet from another Android device. |
 | 🛡️ | **Multi-device trust** | Pair two devices once and every device they already trust learns about the new one. |
 
-<p align="center">
-<img src="site/img/mac-menu.png" width="330" alt="The Gossip menu bar dropdown">
-<img src="site/img/mac-pairing.png" width="200" alt="Pair New Device on the Mac (QR code blurred)">
-<img src="site/img/mac-settings-features.png" width="230" alt="Mac Settings with per-feature switches">
-</p>
-
-<p align="center">
-<img src="site/img/pairing-android.png" width="190" alt="Pairing with a QR code">
-<img src="site/img/permissions-android.png" width="190" alt="Optional permissions">
-<img src="site/img/features-android.png" width="190" alt="Per-feature switches">
-<img src="site/img/relay-android.png" width="190" alt="Relay settings">
-</p>
-
-Every feature has its own per-device switch in Settings. 
-
 ## Install
 
 **Requirements:** macOS 14+ (Apple Silicon and Intel; Intel is untested) · Android 10+ · both devices on the same network to pair.
@@ -98,42 +83,6 @@ Then set up [**Shizuku**](docs/setup-shizuku.md) on the Android device (heavily 
 
 > [!IMPORTANT]
 > Keep every device on the **same version**. Update the Mac app and all your Android devices together.
-
-## How it works
-
-- **Local first.** Devices find each other on the local network and connect directly over TCP. No account, no cloud, nothing sent to the project's authors.
-- **Away from home.** An optional relay (Settings → Relay, off by default) keeps paired devices connected. Everything is end-to-end encrypted between your devices; the relay only sees metadata. Run [your own](relay/README.md) if you prefer. Screen mirroring and Universal Control stay on the same network.
-- **Trust and encryption.** Noise `IK` sessions with pinned keys. You pair by QR code or typed code, and only devices you paired (or that a trusted device vouches for) are accepted.
-
-More in the [architecture overview](docs/architecture.md), the [relay threat model](docs/relay-threat-model.md) and the [FAQ](docs/faq.md).
-
-## Documentation
-
-| For users | For contributors |
-|---|---|
-| [Getting started](docs/getting-started.md): install, first run, permissions, pairing | [Architecture](docs/architecture.md): how the apps fit together |
-| [Setting up Shizuku](docs/setup-shizuku.md): which features need it, how to start it | [Wire protocol](docs/wire-protocol.md): framing, handshake, relay |
-| [Universal Control](docs/universal-control.md): setup, shortcuts, limits | [Message types](schema/message-types.md): the registry both apps follow |
-| [FAQ](docs/faq.md) and [Troubleshooting](docs/troubleshooting.md) | [Building and signing](docs/building-and-signing.md): build, test, release |
-| [Relay](relay/README.md): run your own | [ADRs](docs/adr) |
-
-<details>
-<summary><b>Repository layout</b></summary>
-
-| Path | What's there |
-|---|---|
-| `mac/Gossip` | Mac app (Swift) |
-| `android/app/src/main/kotlin/dev/vmd1/gossip` | Android app (Kotlin) |
-| `desktop/core` | Shared Rust core: transport, trust, state sync, pairing, feature logic |
-| `relay/` | Relay server (TypeScript) and Docker image; also serves the website |
-| `schema/` | Message type registry, the contract between the apps |
-| `site/` | The project website |
-
-</details>
-
-## Contributing
-
-Issues and pull requests are welcome. Build and test instructions are in [Building and signing](docs/building-and-signing.md).
 
 ## License
 

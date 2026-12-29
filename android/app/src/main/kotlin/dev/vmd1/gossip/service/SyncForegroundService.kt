@@ -276,7 +276,7 @@ class SyncForegroundService : Service() {
             bleProximityMonitor.start()
         }
         // GATT server (provider/peripheral role) — phone-only, per
-        // docs/ble-hotspot-protocol.md's "GATT roles": a tablet/Mac only ever requests,
+        // wiki:docs/ble-hotspot-protocol.md's "GATT roles": a tablet/Mac only ever requests,
         // never provides. Started unconditionally on a phone (not gated on the "Provide
         // Instant Hotspot" toggle) — the toggle instead gates the advertisement's
         // capability bit (above) and every individual request inside the server itself

@@ -3,7 +3,7 @@ import CoreBluetooth
 import CryptoKit
 
 /// The GATT *central* (client) side of Instant Hotspot's control channel — Mac only ever
-/// requests, never provides (see `docs/ble-hotspot-protocol.md`'s "GATT roles"). Owns its
+/// requests, never provides (see `wiki:docs/ble-hotspot-protocol.md`'s "GATT roles"). Owns its
 /// own `CBCentralManager` instance, deliberately separate from
 /// `BLEProximityMonitor`'s continuous scan — CoreBluetooth peripheral objects are scoped
 /// to the manager instance that discovered them, so this class re-resolves a peripheral

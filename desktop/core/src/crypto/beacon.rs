@@ -1,5 +1,5 @@
 //! Keyed, rotating BLE proximity beacons: `tag = HMAC-SHA256(key, "gossip-ble-v1" || window as u64 BE)[..8]`.
-//! Checked against `schema/ble-beacon-vectors.json`; see `docs/ble-proximity-protocol.md`.
+//! Checked against `schema/ble-beacon-vectors.json`; see `wiki:docs/ble-proximity-protocol.md`.
 
 use hmac::{Hmac, Mac};
 use sha2::Sha256;

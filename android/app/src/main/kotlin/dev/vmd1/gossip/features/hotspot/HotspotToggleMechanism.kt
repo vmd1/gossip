@@ -169,7 +169,7 @@ object WriteSecureSettingsMechanism : HotspotToggleMechanism {
  * real identity/UID and is exactly what gets rejected) with the caller package spoofed as
  * `"com.android.shell"` — confirmed via a real, currently-maintained reference app
  * (`github.com/supershadoe/delta`) and mirrored by SimpleWear's own `wearsettings` companion
- * app. See `docs/ble-hotspot-protocol.md`'s "Open blocker" section for the full research trail.
+ * app. See `wiki:docs/ble-hotspot-protocol.md`'s "Open blocker" section for the full research trail.
  */
 object ShizukuHotspotMechanism : HotspotToggleMechanism {
     override val id = "shizuku_raw_aidl"

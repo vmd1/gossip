@@ -10,7 +10,7 @@ using Windows.Storage.Streams;
 namespace Gossip.Windows;
 
 /// <summary>
-/// BLE proximity (docs/ble-proximity-protocol.md): scans for the rotating tags a trusted phone advertises, decides which
+/// BLE proximity (wiki:docs/ble-proximity-protocol.md): scans for the rotating tags a trusted phone advertises, decides which
 /// phones are nearby, and runs lock-on-leave. The core's <see cref="LockOnLeave"/> holds the edge-trigger and cooldown
 /// logic; the thresholds here are the same as the Mac's (2 confirming advertisements at RSSI -75 or better to count as
 /// nearby, 6 s without one to count as gone).

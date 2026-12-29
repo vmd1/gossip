@@ -10,7 +10,7 @@ import dev.vmd1.gossip.transport.TransportManager
  * pairing, and capping both the entries per message and the total), applies revocations (clamping `revokedAt`,
  * dropping the connection), replies to a peer that still introduces a revoked device, and decides when the roster is
  * due (on every fresh connection and every five minutes). When its trust changes it reports a snapshot, which
- * [TransportManager] applies to [dev.vmd1.gossip.crypto.TrustedDevicesStore]. See `docs/wire-protocol.md` and
+ * [TransportManager] applies to [dev.vmd1.gossip.crypto.TrustedDevicesStore]. See `wiki:docs/wire-protocol.md` and
  * `schema/message-types.md`.
  *
  * Trust is transitive and automatic: a gossiped entry for a device this device has never paired with directly is merged
